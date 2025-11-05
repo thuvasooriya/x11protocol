@@ -1,0 +1,12 @@
+.{
+    .name = .x11protocol,
+    .version = "0.0.0",
+    .fingerprint = 0x3cff5ce8cc089dac, // Changing this has security and trust implications.
+    .minimum_zig_version = "0.15.2",
+    .dependencies = .{},
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "src",
+    },
+}
